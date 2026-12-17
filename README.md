@@ -26,6 +26,7 @@
 
 <p align="center">
 <a href="https://github.com/Aarion90/Video-Agent"><img src="assets/cards/Video-Agent.svg" alt="Video-Agent" width="49%"></a>
+<a href="https://github.com/Aarion90/browser-agent-benchmark"><img src="assets/cards/browser-agent-benchmark.svg" alt="browser-agent-benchmark" width="49%"></a>
 </p>
 
 Mentored by **Leoson Hoay** (MentorCruise): local-first agents with measured design decisions, evaluation sets and honest known limitations.
@@ -56,6 +57,7 @@ Mentored by **Leoson Hoay** (MentorCruise): local-first agents with measured des
 | 📰 NLP | [bbc-news-text-classification](https://github.com/Aarion90/bbc-news-text-classification) | TF-IDF + linear models for news topics | **98.8% accuracy** |
 | 🔤 Word embeddings | [news-word-embeddings](https://github.com/Aarion90/news-word-embeddings) | Word2Vec & FastText on 120k news snippets | **3/4 analogies** |
 | 🎬 LLM agent | [Video-Agent](https://github.com/Aarion90/Video-Agent) | Videos → transcripts → answers with citations, local-first | **hit@5 0.92** |
+| 🌐 LLM agent | [browser-agent-benchmark](https://github.com/Aarion90/browser-agent-benchmark) | Same tasks against every agent version: output checks, timing, LLM judge | **12 output checks** |
 | ✍️ Generative AI | [tiny-transformer-text-generation](https://github.com/Aarion90/tiny-transformer-text-generation) | GPT-style Transformer written from scratch | **val loss 1.63** |
 
 </details>
