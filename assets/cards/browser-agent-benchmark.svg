@@ -1,56 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="Browser Agent Benchmark">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="Browser Agent">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F1C2B"/><stop offset="1" stop-color="#173647"/></linearGradient>
 <clipPath id="round"><rect width="560" height="200" rx="18"/></clipPath>
-<clipPath id="page"><rect x="12" y="66" width="236" height="162"/></clipPath></defs>
+<clipPath id="page"><rect x="8" y="64" width="176" height="134"/></clipPath>
+<g id="paper"><path d="M0 0 H13 L18 5 V22 H0 Z" fill="#F4F7FA"/><path d="M13 0 V5 H18" fill="#C9D6E8"/><rect x="3" y="8" width="11" height="2" rx="1" fill="#8A97B0"/><rect x="3" y="13" width="9" height="2" rx="1" fill="#8A97B0"/><rect x="3" y="17" width="10" height="2" rx="1" fill="#8A97B0"/></g>
+<path id="folder" d="M0 2 Q0 0 2 0 H7 L9 3 H16 Q18 3 18 5 V13 Q18 15 16 15 H2 Q0 15 0 13 Z"/></defs>
 <g clip-path="url(#round)">
   <rect width="560" height="200" fill="url(#bg)"/>
   <rect width="8" height="200" fill="#2EC4B6"/>
   <g transform="translate(335,22) scale(0.5)" opacity="0.95">
   <g>
-    <rect x="10" y="40" width="240" height="190" rx="12" fill="#1A2B40" stroke="#C9D6E8" stroke-width="2"/>
-    <path d="M10 66 L250 66" stroke="#C9D6E8" stroke-width="2" opacity="0.5"/>
-    <circle cx="27" cy="53" r="5" fill="#F25C54"/><circle cx="43" cy="53" r="5" fill="#FFD166"/><circle cx="59" cy="53" r="5" fill="#2EC4B6"/>
-    <rect x="74" y="45" width="164" height="16" rx="8" fill="#C9D6E8" opacity="0.14"/>
-    <text x="84" y="57" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#D6E2F0">arxiv.org/search</text>
+    <rect x="6" y="40" width="180" height="160" rx="12" fill="#1A2B40" stroke="#C9D6E8" stroke-width="2"/>
+    <path d="M6 64 L186 64" stroke="#C9D6E8" stroke-width="2" opacity="0.5"/>
+    <circle cx="21" cy="52" r="4.5" fill="#F25C54"/><circle cx="35" cy="52" r="4.5" fill="#FFD166"/><circle cx="49" cy="52" r="4.5" fill="#2EC4B6"/>
+    <rect x="62" y="44" width="114" height="15" rx="7.5" fill="#C9D6E8" opacity="0.14"/>
+    <text x="71" y="55" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D6E2F0">arxiv.org/search</text>
     <g clip-path="url(#page)">
-      <rect x="18" y="80" width="224" height="30" rx="6" fill="#2EC4B6" opacity="0.22">
-        <animate attributeName="y" values="80;80;116;116;152;152;188;188;80" keyTimes="0;0.2;0.25;0.45;0.5;0.7;0.75;0.95;1" dur="6s" repeatCount="indefinite"/>
+      <rect x="12" y="74" width="168" height="28" rx="6" fill="#2EC4B6" opacity="0.22">
+        <animate attributeName="y" values="74;74;108;108;142;142;74" keyTimes="0;0.3;0.33;0.63;0.66;0.97;1" dur="6s" repeatCount="indefinite"/>
       </rect>
-      <rect x="26" y="86" width="18" height="18" rx="4" fill="#C9D6E8" opacity="0.55"/><rect x="52" y="87" width="150" height="6" rx="3" fill="#C9D6E8" opacity="0.8"/><rect x="52" y="98" width="104" height="5" rx="2.5" fill="#C9D6E8" opacity="0.4"/>
-      <rect x="26" y="122" width="18" height="18" rx="4" fill="#C9D6E8" opacity="0.55"/><rect x="52" y="123" width="132" height="6" rx="3" fill="#C9D6E8" opacity="0.8"/><rect x="52" y="134" width="118" height="5" rx="2.5" fill="#C9D6E8" opacity="0.4"/>
-      <rect x="26" y="158" width="18" height="18" rx="4" fill="#C9D6E8" opacity="0.55"/><rect x="52" y="159" width="160" height="6" rx="3" fill="#C9D6E8" opacity="0.8"/><rect x="52" y="170" width="90" height="5" rx="2.5" fill="#C9D6E8" opacity="0.4"/>
-      <rect x="26" y="194" width="18" height="18" rx="4" fill="#C9D6E8" opacity="0.55"/><rect x="52" y="195" width="124" height="6" rx="3" fill="#C9D6E8" opacity="0.8"/><rect x="52" y="206" width="110" height="5" rx="2.5" fill="#C9D6E8" opacity="0.4"/>
+      <rect x="20" y="80" width="16" height="16" rx="4" fill="#C9D6E8" opacity="0.55"/><rect x="44" y="81" width="112" height="6" rx="3" fill="#C9D6E8" opacity="0.8"/><rect x="44" y="91" width="78" height="5" rx="2.5" fill="#C9D6E8" opacity="0.4"/>
+      <rect x="20" y="114" width="16" height="16" rx="4" fill="#C9D6E8" opacity="0.55"/><rect x="44" y="115" width="98" height="6" rx="3" fill="#C9D6E8" opacity="0.8"/><rect x="44" y="125" width="90" height="5" rx="2.5" fill="#C9D6E8" opacity="0.4"/>
+      <rect x="20" y="148" width="16" height="16" rx="4" fill="#C9D6E8" opacity="0.55"/><rect x="44" y="149" width="120" height="6" rx="3" fill="#C9D6E8" opacity="0.8"/><rect x="44" y="159" width="70" height="5" rx="2.5" fill="#C9D6E8" opacity="0.4"/>
+      <rect x="20" y="176" width="16" height="16" rx="4" fill="#C9D6E8" opacity="0.55"/><rect x="44" y="177" width="104" height="6" rx="3" fill="#C9D6E8" opacity="0.8"/>
     </g>
     <g>
-      <animateTransform attributeName="transform" type="translate" values="196 92;196 92;180 128;180 128;210 164;210 164;188 200;188 200;196 92" keyTimes="0;0.2;0.25;0.45;0.5;0.7;0.75;0.95;1" dur="6s" repeatCount="indefinite"/>
-      <circle cx="0" cy="0" r="4" fill="none" stroke="#FFD166" stroke-width="2.5">
-        <animate attributeName="r" values="3;3;16;3;3;16;3;3;16;3;3;16;3" keyTimes="0;0.08;0.18;0.2;0.33;0.43;0.45;0.58;0.68;0.7;0.83;0.93;1" dur="6s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0;0.9;0;0;0.9;0;0;0.9;0;0;0.9;0" keyTimes="0;0.08;0.1;0.18;0.33;0.35;0.43;0.58;0.6;0.68;0.83;0.85;0.93" dur="6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="150 84;150 84;136 118;136 118;156 152;156 152;150 84" keyTimes="0;0.3;0.33;0.63;0.66;0.97;1" dur="6s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="3" fill="none" stroke="#FFD166" stroke-width="2.5">
+        <animate attributeName="r" values="3;3;15;3;3;15;3;3;15;3" keyTimes="0;0.06;0.16;0.18;0.39;0.49;0.51;0.72;0.82;1" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;0.9;0;0;0.9;0;0;0.9;0;0" keyTimes="0;0.06;0.08;0.16;0.39;0.41;0.49;0.72;0.74;0.82;1" dur="6s" repeatCount="indefinite"/>
       </circle>
-      <path d="M0 0 L0 22 L6 16 L11 27 L15 25 L10 14 L18 14 Z" fill="#FFFFFF" stroke="#0F1C2B" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M0 0 L0 20 L5.5 14.5 L10 24.5 L13.5 23 L9 13 L16 13 Z" fill="#FFFFFF" stroke="#0F1C2B" stroke-width="1.5" stroke-linejoin="round"/>
     </g>
   </g>
-  <path d="M256 135 L274 135" stroke="#C9D6E8" stroke-width="2.5" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" values="16;0" dur="1s" repeatCount="indefinite"/></path>
-  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4s" repeatCount="indefinite"/>
-    <rect x="276" y="40" width="134" height="190" rx="14" fill="#F4F7FA" opacity="0.13" stroke="#C9D6E8" stroke-width="2"/>
-    <text x="290" y="62" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#fff">checks</text>
-    <rect x="290" y="74" width="14" height="14" rx="3" fill="none" stroke="#C9D6E8" stroke-width="1.8"/><rect x="312" y="78" width="80" height="6" rx="3" fill="#C9D6E8" opacity="0.75"/>
-    <path d="M292 81 L296 85 L303 76" fill="none" stroke="#2EC4B6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2;0.23;0.95;1" dur="6s" repeatCount="indefinite"/></path>
-    <rect x="290" y="98" width="14" height="14" rx="3" fill="none" stroke="#C9D6E8" stroke-width="1.8"/><rect x="312" y="102" width="64" height="6" rx="3" fill="#C9D6E8" opacity="0.75"/>
-    <path d="M292 105 L296 109 L303 100" fill="none" stroke="#2EC4B6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.45;0.48;0.95;1" dur="6s" repeatCount="indefinite"/></path>
-    <rect x="290" y="122" width="14" height="14" rx="3" fill="none" stroke="#C9D6E8" stroke-width="1.8"/><rect x="312" y="126" width="84" height="6" rx="3" fill="#C9D6E8" opacity="0.75"/>
-    <path d="M292 129 L296 133 L303 124" fill="none" stroke="#2EC4B6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.7;0.73;0.95;1" dur="6s" repeatCount="indefinite"/></path>
-    <rect x="290" y="146" width="14" height="14" rx="3" fill="none" stroke="#C9D6E8" stroke-width="1.8"/><rect x="312" y="150" width="58" height="6" rx="3" fill="#C9D6E8" opacity="0.75"/>
-    <path d="M292 153 L296 157 L303 148" fill="none" stroke="#2EC4B6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.9;0.92;0.95;1" dur="6s" repeatCount="indefinite"/></path>
-    <rect x="290" y="172" width="106" height="5" rx="2.5" fill="#C9D6E8" opacity="0.25"/>
-    <rect x="290" y="172" width="10" height="5" rx="2.5" fill="#FFD166"><animate attributeName="width" values="6;106;106;6" keyTimes="0;0.9;0.97;1" dur="6s" repeatCount="indefinite"/></rect>
-    <rect x="290" y="190" width="106" height="26" rx="13" fill="#2EC4B6"><animate attributeName="opacity" values="0.35;0.35;1;1;0.35" keyTimes="0;0.9;0.93;0.97;1" dur="6s" repeatCount="indefinite"/></rect>
-    <text x="343" y="208" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#0F1C2B">LLM judge ✓</text>
+  <path d="M192 120 L206 120" stroke="#C9D6E8" stroke-width="2.5" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" values="16;0" dur="1s" repeatCount="indefinite"/></path>
+  <rect x="210" y="26" width="204" height="212" rx="14" fill="#F4F7FA" opacity="0.12" stroke="#C9D6E8" stroke-width="2"/>
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#D6E2F0">
+    <text x="222" y="48" font-weight="700" fill="#fff">AIResearchOutput/</text>
+    <rect x="216" y="56" width="192" height="24" rx="6" fill="#6BCB77" opacity="0"><animate attributeName="opacity" values="0;0;0.35;0;0;0.35;0;0" keyTimes="0;0.24;0.27;0.34;0.9;0.93;0.99;1" dur="6s" repeatCount="indefinite"/></rect>
+    <text x="222" y="73" fill="#8A97B0">├</text><use href="#folder" x="238" y="61" fill="#6BCB77"/><text x="262" y="73" fill="#BDF0C4">PDFs/Approved/</text>
+    <rect x="216" y="82" width="192" height="24" rx="6" fill="#F25C54" opacity="0"><animate attributeName="opacity" values="0;0;0.35;0;0" keyTimes="0;0.57;0.6;0.67;1" dur="6s" repeatCount="indefinite"/></rect>
+    <text x="222" y="99" fill="#8A97B0">├</text><use href="#folder" x="238" y="87" fill="#F25C54" opacity="0.85"/><text x="262" y="99" fill="#F7C1BC">PDFs/Rejected/</text>
+    <text x="222" y="125" fill="#8A97B0">├</text><use href="#folder" x="238" y="113" fill="#C9D6E8" opacity="0.6"/><text x="262" y="125">Data/</text>
+    <text x="222" y="151" fill="#8A97B0">├</text><use href="#folder" x="238" y="139" fill="#C9D6E8" opacity="0.6"/><text x="262" y="151">Reports/</text>
+    <text x="222" y="177" fill="#8A97B0">├</text><use href="#folder" x="238" y="165" fill="#C9D6E8" opacity="0.6"/><text x="262" y="177">Cache/</text>
+    <text x="222" y="203" fill="#8A97B0">└</text><use href="#folder" x="238" y="191" fill="#C9D6E8" opacity="0.6"/><text x="262" y="203">Logs/</text>
   </g>
-  <text x="210" y="290" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#D6E2F0">tasks → agent run → checks → LLM judge</text></g>
+  <rect x="222" y="212" width="180" height="5" rx="2.5" fill="#C9D6E8" opacity="0.25"/>
+  <rect x="222" y="212" width="10" height="5" rx="2.5" fill="#FFD166"><animate attributeName="width" values="8;180;180;8" keyTimes="0;0.95;0.98;1" dur="6s" repeatCount="indefinite"/></rect>
+  <use href="#paper" opacity="0">
+    <animateTransform attributeName="transform" type="translate" values="160 90;160 90;378 58;378 58" keyTimes="0;0.08;0.26;1" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.07;0.09;0.24;0.28;1" dur="6s" repeatCount="indefinite"/>
+  </use>
+  <use href="#paper" opacity="0">
+    <animateTransform attributeName="transform" type="translate" values="146 124;146 124;378 84;378 84" keyTimes="0;0.41;0.59;1" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4;0.42;0.57;0.61;1" dur="6s" repeatCount="indefinite"/>
+  </use>
+  <use href="#paper" opacity="0">
+    <animateTransform attributeName="transform" type="translate" values="166 158;166 158;378 58;378 58" keyTimes="0;0.74;0.92;1" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.73;0.75;0.9;0.94;1" dur="6s" repeatCount="indefinite"/>
+  </use>
+  <text x="210" y="290" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#D6E2F0">search → LLM judge → PDFs: Approved · Rejected</text></g>
   <text x="28" y="62" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="800" fill="#fff">Browser Agent</text>
-  <text x="28" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#D6E2F0">Benchmark · checks · LLM judge</text>
-  <rect x="28" y="128" width="150" height="34" rx="17" fill="#2EC4B6"/>
-  <text x="103" y="150" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#0F1C2B">12 output checks</text>
+  <text x="28" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#D6E2F0">Papers → LLM judge → PDF library</text>
+  <rect x="28" y="128" width="204" height="34" rx="17" fill="#2EC4B6"/>
+  <text x="130" y="150" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#0F1C2B">5,210 PDFs downloaded</text>
 </g>
 </svg>
