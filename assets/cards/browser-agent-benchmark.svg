@@ -61,8 +61,8 @@
   </use>
   <text x="210" y="290" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#D6E2F0">search → LLM judge → PDFs: Approved · Rejected</text></g>
   <text x="28" y="62" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="800" fill="#fff">Browser Agent</text>
-  <text x="28" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#D6E2F0">Papers → LLM judge → PDF library</text>
-  <rect x="28" y="128" width="204" height="34" rx="17" fill="#2EC4B6"/>
-  <text x="130" y="150" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#0F1C2B">5,210 PDFs downloaded</text>
+  <text x="28" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#D6E2F0">5,210 PDFs: approved, rejected and why</text>
+  <rect x="28" y="128" width="262" height="34" rx="17" fill="#2EC4B6"/>
+  <text x="159" y="150" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#0F1C2B">89.3% judge–critic agreement</text>
 </g>
 </svg>
