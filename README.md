@@ -57,7 +57,7 @@ Mentored by **Leoson Hoay** (MentorCruise): local-first agents with measured des
 | 📰 NLP | [bbc-news-text-classification](https://github.com/Aarion90/bbc-news-text-classification) | TF-IDF + linear models for news topics | **98.8% accuracy** |
 | 🔤 Word embeddings | [news-word-embeddings](https://github.com/Aarion90/news-word-embeddings) | Word2Vec & FastText on 120k news snippets | **3/4 analogies** |
 | 🎬 LLM agent | [Video-Agent](https://github.com/Aarion90/Video-Agent) | Videos → transcripts → answers with citations, local-first | **hit@5 0.92** |
-| 🌐 LLM agent | [browser-agent-benchmark](https://github.com/Aarion90/browser-agent-benchmark) | Paper agent + benchmark: search, LLM judge, PDFs sorted into Approved / Rejected | **5,210 PDFs downloaded** |
+| 🌐 LLM agent | [browser-agent-benchmark](https://github.com/Aarion90/browser-agent-benchmark) | Paper agent: 5,210 PDFs catalogued as approved / rejected with the LLM judge's reasons | **89.3% judge–critic agreement** |
 | ✍️ Generative AI | [tiny-transformer-text-generation](https://github.com/Aarion90/tiny-transformer-text-generation) | GPT-style Transformer written from scratch | **val loss 1.63** |
 
 </details>
